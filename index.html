@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+<htm lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <title>Foodrush</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- sidebar -->
+    <div class="sidebar">
+        <!-- logo -->
+        <a class="logo" href="#home"><h1>FoodRush</h1></a>
+
+        <!-- list of menus -->
+        <div class="sidebar-menus">
+            <a href="#home"><ion-icon name="storefront-outline"></ion-icon>Home</a>
+            <a href="#bills"><ion-icon name="receipt-outline"></ion-icon>Bills</a>
+            <a href="#wallet"><ion-icon name="wallet-outline"></ion-icon>Wallet</a>
+            <a href="#notifications"><ion-icon name="notifications-outline"></ion-icon>Notifications</a>
+            <a href="#contact"><ion-icon name="chatbubbles-outline"></ion-icon>Contact</a>
+            <a href="#settings"><ion-icon name="settings-outline"></ion-icon>Settings</a>
+        </div>   
+        <!-- logout -->
+        <div class="sidebar-logout">
+            <a href="#logout"><ion-icon name="log-out-outline"></ion-icon>Logout</a>
+        </div>
+    </div>
+
+<!-- main -->
+<div id="home" class="main">
+    <!-- main navbar -->
+    <div class="main-navbar">
+        <!-- menu when appear on mobile version -->
+        <ion-icon class="menu-toggle" name="menu-outline"></ion-icon>
+        <!-- search bar -->
+        <div class="search">
+            <input type="text" placeholder="Wetin u wan chop?">
+            <button class="search-btn">Search</button>
+        </div>
+        <!-- profile icon on left side of navbar -->
+        <div class="profile">
+            <a class="cart" href="#"><ion-icon name="cart-outline"></ion-icon></a>
+            <a class="user" href="#"><ion-icon name="person-outline"></ion-icon></a>
+        </div>
+    </div>
+    <!-- main highlight -->
+     <div class="main-highlight">
+        <!-- title section and arrow -->
+         <div class="main-header">
+            <h2 class="main-title">Recommendations</h2>
+            <div class="main-arrow">
+                <ion-icon class="back" name="chevron-back-circle-outline"></ion-icon>
+                <ion-icon class="next" name="chevron-forward-circle-outline"></ion-icon>
+            </div>
+        </div>
+        <!-- highligh menu -->
+         <div class="highlight-wrapper">
+            <div class="highlight-card">
+                <img class="image-highlight" src="img/Egusi Soup & Fufu.jpeg">
+                <div class="highlight-desc">
+                    <h4>Fufu & Egusi</h4>
+                    <p>N5000</p>
+                </div>
+            </div>
+            <div class="highlight-card">
+                <img class="image-highlight" src="img/download (1).jpeg">
+                <div class="highlight-desc">
+                    <h4>Rice & Stew</h4>
+                    <p>N5000</p>
+                </div>
+            </div>
+            <div class="highlight-card">
+                <img class="image-highlight" src="img/African cuisine.jpeg">
+                <div class="highlight-desc">
+                    <h4>Catfish Barbeque</h4>
+                    <p>N5000</p>
+                </div>
+            </div>
+            <div class="highlight-card">
+                <img class="image-highlight" src="img/Spaghetti ala Bolonesa - Tasting With Tina.jpeg">
+                <div class="highlight-desc">
+                    <h4>Jellof Spaghetti</h4>
+                    <p>N4000</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- main menus / order -->
+     <div class="main-menus">
+        <!--filter section-->
+        <div class="main-filter">
+            <div>
+                <h2 class="main-title-1">Main<br>Category</h2>
+                <div class="main-arrow">
+                    <ion-icon class="back-menus" name="chevron-back-circle-outline"></ion-icon>
+                    <ion-icon class="next-menus" name="chevron-forward-circle-outline"></ion-icon>
+                </div>
+            </div>
+            <div class="filter-wrapper">
+                <div class="filter-card">
+                    <div class="filter-icon">
+                        <ion-icon name="restaurant-outline"></ion-icon>
+                    </div>
+                    <p>Main Menu</p>
+                </div>
+                <div class="filter-card">
+                    <div class="filter-icon">
+                        <ion-icon name="fast-food-outline"></ion-icon>
+                    </div>
+                    <p>Small chops</p>
+                </div>
+                <div class="filter-card">
+                    <div class="filter-icon">
+                        <ion-icon name="pizza-outline"></ion-icon>
+                    </div>
+                    <p>Grills</p>
+                </div>
+                <div class="filter-card">
+                    <div class="filter-icon">
+                        <ion-icon name="wine-outline"></ion-icon>
+                    </div>
+                    <p>Drinks</p>
+                </div>
+                <div class="filter-card">
+                    <div class="filter-icon">
+                        <ion-icon name="ice-cream-outline"></ion-icon>
+                    </div>
+                    <p>Ice cream</p>
+                </div>
+                <div class="filter-card">
+                    <div class="filter-icon">
+                        <ion-icon name="cafe-outline"></ion-icon>
+                    </div>
+                    <p>Coffee</p>
+                </div>
+                <div class="filter-card">
+                    <div class="filter-icon">
+                        <ion-icon name="cafe-outline"></ion-icon>
+                    </div>
+                    <p>Coffee</p>
+                </div>
+                <div class="filter-card">
+                    <div class="filter-icon">
+                        <ion-icon name="nutrition-outline"></ion-icon>
+                    </div>
+                    <p>Healthy</p>
+                </div>
+            </div>
+        </div>
+        <hr class="divider">
+        <!--list of food menus-->
+        <div class="main-details">
+            <h2 class="main-title-2">Choose order</h2>
+            <div class="detail-wrapper">
+                <div class="detail-card">
+                    <img class="detail-img" src="img/African cuisine.jpeg">
+                    <div class="detail-desc">
+                        <div class="detail-name">
+                        <h4>Fish Barbeque</h4>
+                        <p class="detail-sub">Lorem ipsum dolor sit amet consectetur provident doloremque minima</p>
+                        <p class="price">N5000.00</p>
+                        </div>
+                        <ion-icon class="detail-favorites" name="bookmark-outline"></ion-icon>
+                    </div>
+                </div>
+                <div class="detail-card">
+                    <img class="detail-img" src="img/download.jpeg">
+                    <div class="detail-desc">
+                        <div class="detail-name">
+                        <h4>Yam and Sauce</h4>
+                        <p class="detail-sub">Lorem ipsum dolor sit amet consectetur provident doloremque minima</p>
+                        <p class="price">N5000.00</p>
+                        </div>
+                        <ion-icon class="detail-favorites" name="bookmark-outline"></ion-icon>
+                    </div>
+                </div>
+                <div class="detail-card">
+                    <img class="detail-img" src="img/aprildump food lifestyle.jpeg">
+                    <div class="detail-desc">
+                        <div class="detail-name">
+                        <h4>Beans and Plantain</h4>
+                        <p class="detail-sub">Lorem ipsum dolor sit amet consectetur provident doloremque minima</p>
+                        <p class="price">N5000.00</p>
+                        </div>
+                        <ion-icon class="detail-favorites" name="bookmark-outline"></ion-icon>
+                    </div>
+                </div>
+                <div class="detail-card">
+                    <img class="detail-img" src="img/No one makes Moi Moi this good moimoi.jpeg">
+                    <div class="detail-desc">
+                        <div class="detail-name">
+                        <h4>Moi-moi</h4>
+                        <p class="detail-sub">Lorem ipsum dolor sit amet consectetur provident doloremque minima</p>
+                        <p class="price">N5000.00</p>
+                        </div>
+                        <ion-icon class="detail-favorites" name="bookmark-outline"></ion-icon>
+                    </div>
+                </div>
+                <div class="detail-card">
+                    <img class="detail-img" src="img/Africa dishes and recipes.jpeg">
+                    <div class="detail-desc">
+                        <div class="detail-name">
+                        <h4>Amala and Gbegiri</h4>
+                        <p class="detail-sub">Lorem ipsum dolor sit amet consectetur provident doloremque minima</p>
+                        <p class="price">N5000.00</p>
+                        </div>
+                        <ion-icon class="detail-favorites" name="bookmark-outline"></ion-icon>
+                    </div>
+                </div>
+                <div class="detail-card">
+                    <img class="detail-img" src="img/Egusi Soup & Fufu.jpeg">
+                    <div class="detail-desc">
+                        <div class="detail-name">
+                        <h4>Fufu and Egusi</h4>
+                        <p class="detail-sub">Lorem ipsum dolor sit amet consectetur provident doloremque minima</p>
+                        <p class="price">N5000.00</p>
+                        </div>
+                        <ion-icon class="detail-favorites" name="bookmark-outline"></ion-icon>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+<script src="https://code.jquery.com/jquery-2.2.4.min.js"></script>
+<script src="app.js"></script>
+</body> 
+</html>
